@@ -11,19 +11,21 @@
 \begin{document}
 
 \maketitle
-\hrule\hfill\\[0.2cm]
+\hrule
+\vspace{0.2cm}
 
 \tableofcontents
-\hrule\hfill\\[0.2cm]
+\hrule
+\vspace{0.2cm}
 
 \section{Projektaufgabe}
 In dieser Aufgabe beschäftigen wir uns mit Objektorientierung in Python.
-Der Fokus liegt auf der Implementierung einer Klasse, dabei nutzen wir insbesondere auch Magic Methods.\\
+Der Fokus liegt auf der Implementierung einer Klasse, dabei nutzen wir insbesondere auch Magic Methods.
+\par
 
 \begin{figure}
     \centering
     \includegraphics[width=12cm, height=5cm]{./../diagram/classes_files.png}
-    \label{fig:Abbildung 1}
     \caption{ Darstellung der Klassenbeziehungen.}
 \end{figure}
 
@@ -39,7 +41,7 @@ Bisher fehlt aber noch die Implementierung eines Datensatzes mit allen Operation
 Implementieren Sie eine Klasse "DataSet" als eine Unterklasse von "DataSetInterface".\\
 \\
 \subsection{Aufbau}
-Es gibt drei Dateien, "dataset.py", "main.py" und "implementation.py"$^*$.
+Es gibt drei Dateien, "dataset.py", "main.py" und "implementation.py"\textsuperscript{*}.
 In der "dataset.py" befinden sich die Klassen "DataSetInterface" und "DataSetItem",
 in der Datei "implementation.py" muss die Klasse "DataSet" implementiert werden.
 Die Datei "main.py" nutzt die Klassen "DataSet" und "DataSetItem" aus den jeweiligen Dateien und testet die Schnittstelle und Operationen von "DataSetInterface".\\
@@ -47,16 +49,26 @@ Die Datei "main.py" nutzt die Klassen "DataSet" und "DataSetItem" aus den jeweil
 \subsection{Methoden}
 Bei der Klasse "DataSet" sind insbesondere folgenden Methoden zu implementieren, die genaue Spezifikation finden Sie in der "dataset.py":\\
 \begin{itemize}
-    \item \_\_setitem\_\_(self, name, id\_content)\\\hspace*{1cm} Hinzufügen eines Datums, mit Name, ID und Inhalt\\
-    \item \_\_iadd\_\_(self, item)\\\hspace*{1cm} Hinzufügen eines "DataSetItem"
-    \item \_\_delitem\_\_(self, name)\\\hspace*{1cm} Löschen eines Datums auf Basis des Namens. Das heißt auch, dass der Name eines Datums ein eindeutiger Schlüssel ist und jeder Name nur einmal pro Datensatz vorkommen kann.
-    \item \_\_contains\_\_(self, name)\\\hspace*{1cm} Prüfung, ob ein Datum mit diesem Namen im Datensatz vorhanden ist.
-    \item \_\_getitem\_\_(self, name)\\\hspace*{1cm} Abrufen des Datums über seinen Namen.
-    \item \_\_and\_\_(self, dataset)\\\hspace*{1cm} Schnittmenge zweier Datensätze bestimmen und als einen neuen Datensatz zurückgeben.
-    \item \_\_or\_\_(self, dataset)\\\hspace*{1cm} Vereinigungen zweier Datensätze bestimmen und als einen neuen Datensatz zurückgeben.
-    \item \_\_iter\_\_(self)\\\hspace*{1cm} Iteration über alle Daten des Datensatzes.
-    \item filtered\_iterate(self, filter)\\\hspace*{1cm}Gefilterte Iteration über alle Daten den Datensatzes (es ist möglich eine Sortierung für die Reihenfolge der Iteration anzugeben).\\ 
-    \item \_\_len\_\_(self)\\\hspace*{1cm} Anzahl der Daten in einem Datensatz abrufen.
+    \item \_\_setitem\_\_(self, name, id\_content)\\
+            \hspace*{1cm} Hinzufügen eines Datums, mit Name, ID und Inhalt\\
+    \item \_\_iadd\_\_(self, item)\\
+            \hspace*{1cm} Hinzufügen eines "DataSetItem"
+    \item \_\_delitem\_\_(self, name)\\ 
+            \hspace*{1cm} Löschen eines Datums auf Basis des Namens. Das heißt auch, dass der Name eines Datums ein eindeutiger Schlüssel ist und jeder Name nur einmal pro Datensatz vorkommen kann.
+    \item \_\_contains\_\_(self, name)\\
+            \hspace*{1cm} Prüfung, ob ein Datum mit diesem Namen im Datensatz vorhanden ist.
+    \item \_\_getitem\_\_(self, name)\\
+            \hspace*{1cm} Abrufen des Datums über seinen Namen.
+    \item \_\_and\_\_(self, dataset)\\
+            \hspace*{1cm} Schnittmenge zweier Datensätze bestimmen und als einen neuen Datensatz zurückgeben.
+    \item \_\_or\_\_(self, dataset)\\
+            \hspace*{1cm} Vereinigungen zweier Datensätze bestimmen und als einen neuen Datensatz zurückgeben.
+    \item \_\_iter\_\_(self)\\
+            \hspace*{1cm} Iteration über alle Daten des Datensatzes.
+    \item filtered\_iterate(self, filter)\\
+            \hspace*{1cm}Gefilterte Iteration über alle Daten den Datensatzes (es ist möglich eine Sortierung für die Reihenfolge der Iteration anzugeben).\\ 
+    \item \_\_len\_\_(self)\\
+            \hspace*{1cm} Anzahl der Daten in einem Datensatz abrufen.
 \end{itemize}
 
 
@@ -69,5 +81,5 @@ Das VPL nutzt den gleichen Code, wobei die "main.py" um weitere Testfälle und �
 Die Überprüfungen dienen dazu sicherzustellen, dass Sie die richtigen Klassen nutzen.\\
 %
 \hrule\hfill\\[0.2cm]
-$^*$ Dateien befinden sich im Ordner "/code/" dieses Git-Repositories.\\
+\textsuperscript{*} Dateien befinden sich im Ordner "/code/" dieses Git-Repositories.\\
 \end{document}
